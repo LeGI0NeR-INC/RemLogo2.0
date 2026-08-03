@@ -1,0 +1,37 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="96" fill="#0B0B0D"/>
+  <rect x="28" y="28" width="456" height="456" rx="72" fill="#0F1013" stroke="#25262B" stroke-width="4"/>
+
+  <g filter="url(#iconGlow)">
+    <circle cx="138" cy="150" r="10" fill="#FF8A00"/>
+    <circle cx="252" cy="112" r="10" fill="#FF8A00"/>
+    <circle cx="332" cy="192" r="10" fill="#FF8A00"/>
+    <path d="M138 150L252 112L332 192" stroke="url(#iconLink)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <rect x="128" y="188" width="32" height="144" rx="16" fill="url(#iconAccent)"/>
+  <rect x="206" y="164" width="32" height="168" rx="16" fill="url(#iconAccent)"/>
+  <path d="M280 164L340 332" stroke="url(#iconAccent)" stroke-width="32" stroke-linecap="round"/>
+
+  <path d="M118 372H394" stroke="#3A2A19" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="170" cy="372" r="10" fill="#FF8A00"/>
+  <circle cx="256" cy="372" r="10" fill="#FF8A00"/>
+  <circle cx="342" cy="372" r="10" fill="#FF8A00"/>
+
+  <defs>
+    <linearGradient id="iconAccent" x1="128" y1="156" x2="360" y2="344" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#191A1E"/>
+      <stop offset="0.45" stop-color="#5B3A1C"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="iconLink" x1="138" y1="112" x2="332" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D241C"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <filter id="iconGlow" x="110" y="84" width="250" height="136" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur"/>
+    </filter>
+  </defs>
+</svg>

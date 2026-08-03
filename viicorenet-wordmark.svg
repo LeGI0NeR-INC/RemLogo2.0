@@ -1,0 +1,111 @@
+<svg width="960" height="280" viewBox="0 0 960 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="280" rx="28" fill="#0B0B0D"/>
+  <rect x="24" y="24" width="912" height="232" rx="22" fill="url(#panelGlow)" stroke="#2A2A2F"/>
+
+  <g filter="url(#softGlow)">
+    <circle cx="114" cy="86" r="6" fill="#FF8A00"/>
+    <circle cx="174" cy="68" r="6" fill="#FF8A00"/>
+    <circle cx="198" cy="132" r="6" fill="#FF8A00"/>
+    <path d="M114 86L174 68L198 132" stroke="url(#nodeLink)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <rect x="84" y="102" width="18" height="88" rx="9" fill="url(#accentFill)"/>
+    <rect x="128" y="90" width="18" height="100" rx="9" fill="url(#accentFill)"/>
+    <path d="M166 90L198 190" stroke="url(#accentFill)" stroke-width="18" stroke-linecap="round"/>
+  </g>
+
+  <text x="260" y="126" fill="url(#charV1)" font-size="62" font-weight="700" font-family="Rajdhani, Segoe UI, Arial, sans-serif">V</text>
+  <text x="300" y="126" fill="url(#charI1)" font-size="62" font-weight="700" font-family="Rajdhani, Segoe UI, Arial, sans-serif">I</text>
+  <text x="326" y="126" fill="url(#charI2)" font-size="62" font-weight="700" font-family="Rajdhani, Segoe UI, Arial, sans-serif">I</text>
+  <text x="368" y="126" fill="url(#charC)" font-size="62" font-weight="600" font-family="Rajdhani, Segoe UI, Arial, sans-serif">C</text>
+  <text x="409" y="126" fill="url(#charO)" font-size="62" font-weight="600" font-family="Rajdhani, Segoe UI, Arial, sans-serif">o</text>
+  <text x="444" y="126" fill="url(#charR)" font-size="62" font-weight="600" font-family="Rajdhani, Segoe UI, Arial, sans-serif">r</text>
+  <text x="471" y="126" fill="url(#charE1)" font-size="62" font-weight="600" font-family="Rajdhani, Segoe UI, Arial, sans-serif">e</text>
+  <text x="513" y="126" fill="url(#charN)" font-size="62" font-weight="600" font-family="Rajdhani, Segoe UI, Arial, sans-serif">N</text>
+  <text x="558" y="126" fill="url(#charE2)" font-size="62" font-weight="600" font-family="Rajdhani, Segoe UI, Arial, sans-serif">e</text>
+  <text x="596" y="126" fill="url(#charT)" font-size="62" font-weight="600" font-family="Rajdhani, Segoe UI, Arial, sans-serif">t</text>
+
+  <text x="263" y="178" fill="#A1A1AA" font-size="24" font-weight="500" font-family="Rajdhani, Segoe UI, Arial, sans-serif" letter-spacing="5">
+    SECURE ROUTING NETWORK
+  </text>
+
+  <rect x="262" y="198" width="412" height="2" rx="1" fill="url(#accentLine)"/>
+  <circle cx="690" cy="199" r="5" fill="#FF8A00"/>
+  <circle cx="714" cy="199" r="5" fill="#FFB347"/>
+
+  <defs>
+    <linearGradient id="panelGlow" x1="480" y1="24" x2="480" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101014"/>
+      <stop offset="1" stop-color="#0E0E10"/>
+    </linearGradient>
+    <linearGradient id="accentFill" x1="84" y1="88" x2="228" y2="212" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1A1E"/>
+      <stop offset="0.42" stop-color="#694116"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="charV1" x1="260" y1="82" x2="294" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17181C"/>
+      <stop offset="0.5" stop-color="#6A4318"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="charI1" x1="300" y1="82" x2="322" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17181C"/>
+      <stop offset="0.5" stop-color="#6A4318"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="charI2" x1="326" y1="82" x2="348" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17181C"/>
+      <stop offset="0.5" stop-color="#6A4318"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="charC" x1="368" y1="82" x2="405" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17181C"/>
+      <stop offset="0.5" stop-color="#6A4318"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="charO" x1="409" y1="82" x2="441" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17181C"/>
+      <stop offset="0.5" stop-color="#6A4318"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="charR" x1="444" y1="82" x2="468" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17181C"/>
+      <stop offset="0.5" stop-color="#6A4318"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="charE1" x1="471" y1="82" x2="504" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17181C"/>
+      <stop offset="0.5" stop-color="#6A4318"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="charN" x1="513" y1="82" x2="551" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17181C"/>
+      <stop offset="0.5" stop-color="#6A4318"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="charE2" x1="558" y1="82" x2="591" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17181C"/>
+      <stop offset="0.5" stop-color="#6A4318"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="charT" x1="596" y1="82" x2="620" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17181C"/>
+      <stop offset="0.5" stop-color="#6A4318"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="nodeLink" x1="114" y1="74" x2="198" y2="132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2A2118"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="262" y1="199" x2="714" y2="199" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8A00"/>
+      <stop offset="1" stop-color="#FFB347"/>
+    </linearGradient>
+    <filter id="softGlow" x="94" y="48" width="124" height="104" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="6" result="effect1_foregroundBlur"/>
+    </filter>
+  </defs>
+</svg>
